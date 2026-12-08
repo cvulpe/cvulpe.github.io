@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A portfolio of Microsoft Power Platform projects by cvulpe.">
+  <title>Power Platform Portfolio | cvulpe</title>
+  <style>
+    :root{color-scheme:dark;--bg:#101820;--panel:#17242d;--line:#354852;--ink:#f2f6f7;--muted:#bbcbd1;--accent:#9eead2}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+    a{color:var(--accent);text-underline-offset:.25em}
+    :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+    .wrap{width:min(72rem,calc(100% - 2.5rem));margin-inline:auto}
+    header{border-bottom:1px solid var(--line)}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1rem 0}
+    nav div{display:flex;gap:1.15rem;flex-wrap:wrap}
+    .brand{font-weight:750;color:var(--ink);text-decoration:none}
+    .hero{padding:clamp(4rem,10vw,8rem) 0;background:radial-gradient(ellipse at 86% 12%,#21413f,transparent 58%)}
+    h1,h2,h3,p{margin:0}
+    h1{font-size:clamp(3rem,8vw,6.6rem);letter-spacing:-.07em;line-height:.98;max-width:10ch}
+    h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.1;letter-spacing:-.04em}
+    h3{font-size:1.3rem;line-height:1.25}
+    .hero p,.intro{color:var(--muted);max-width:57ch;margin-top:1.2rem}
+    .cta{display:inline-block;margin-top:1.75rem;background:var(--accent);color:#102a23;padding:.65rem 1rem;border-radius:.45rem;text-decoration:none;font-weight:700}
+    main section:not(.hero){padding:3rem 0;border-top:1px solid var(--line)}
+    .controls{display:flex;align-items:center;gap:.85rem;flex-wrap:wrap;margin:1.45rem 0}
+    select{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:.4rem;padding:.45rem 2rem .45rem .7rem;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--accent) 50%),linear-gradient(135deg,var(--accent) 50%,transparent 50%);background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;background-size:5px 5px;background-repeat:no-repeat}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+    article{border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:.65rem;background:var(--panel);padding:1.3rem}
+    article p{margin-top:.7rem;color:var(--muted)}
+    .tags{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;list-style:none;margin:1rem 0}
+    .tags li{padding:.1rem .5rem;border:1px solid var(--line);border-radius:.35rem;color:var(--accent);font-size:.875rem}
+    details{border-top:1px solid var(--line);padding-top:.75rem}
+    summary{cursor:pointer;font-weight:650}
+    .count,.status{color:var(--muted);font-size:.875rem}
+    footer{border-top:1px solid var(--line);padding:1.5rem 0}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header id="top">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#top">cvulpe</a>
+      <div><a href="#projects">Projects</a><a href="#about">About</a><a href="https://github.com/cvulpe">GitHub</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Power Platform portfolio</h1>
+        <p>Apps, automation, and analytics projects built around real workflows.</p>
+        <a class="cta" href="#projects">Explore projects</a>
+      </div>
+    </section>
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="controls">
+          <label for="technology">Filter by technology</label>
+          <select id="technology">
+            <option value="all">All technologies</option>
+            <option>Power Automate</option><option>Canvas Apps</option><option>Model-driven Apps</option>
+            <option>Dataverse</option><option>Power BI</option><option>Fabric</option>
+            <option>Code Apps</option><option>Copilot Studio</option>
+          </select>
+          <span class="count" id="count" role="status">3 projects</span>
+        </div>
+        <div class="grid">
+          <article data-tech="Model-driven Apps|Power Automate|Dataverse">
+            <h3>Outdoor Contracts</h3>
+            <p>A model-driven app for managing outdoor activities and tracking instructor assignments over time.</p>
+            <ul class="tags" aria-label="Technologies"><li>Model-driven Apps</li><li>Power Automate</li><li>Dataverse</li></ul>
+            <details>
+              <summary>Project details</summary>
+              <p>Staff update the current instructor on an activity. A background flow records assignment changes in Dataverse, preserving a history of handoffs.</p>
+              <p class="status">Diagrams and demo resources will be added here.</p>
+            </details>
+          </article>
+          <article data-tech="Power Automate">
+            <h3>Power Automate Error Handler</h3>
+            <p>A workflow pattern for identifying failed and timed-out actions in a Power Automate flow.</p>
+            <ul class="tags" aria-label="Technologies"><li>Power Automate</li></ul>
+            <details>
+              <summary>Project details</summary>
+              <p>A deliberate failure provides a scenario for testing the error-handling scope. The scope filters action results by status to identify where the run failed.</p>
+              <p class="status">Flow export and run evidence will be added here.</p>
+            </details>
+          </article>
+          <article data-tech="Power BI|Fabric">
+            <h3>Feedback Analytics</h3>
+            <p>A planned demo tracing feedback from SQL queries in Fabric to a Power BI report.</p>
+            <ul class="tags" aria-label="Technologies"><li>Power BI</li><li>Fabric</li></ul>
+            <details>
+              <summary>Project details</summary>
+              <p>The demo will use sample feedback to show how the data is prepared and which measures appear in the report.</p>
+              <p class="status">Report, notebook, and SQL files will be added here.</p>
+            </details>
+          </article>
+        </div>
+        <p class="intro" id="empty" hidden>No projects in this category yet.</p>
+      </div>
+    </section>
+    <section id="about">
+      <div class="wrap">
+        <h2>About</h2>
+        <p class="intro">I’m building practical solutions with Microsoft Power Platform. This portfolio documents the workflows I’ve built and the examples I’m developing.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="https://github.com/cvulpe">cvulpe on GitHub</a></div></footer>
+  <script>
+    const filter = document.querySelector('#technology');
+    const projects = [...document.querySelectorAll('article[data-tech]')];
+    const count = document.querySelector('#count');
+    const empty = document.querySelector('#empty');
+
+    function updateProjects() {
+      let visible = 0;
+      for (const project of projects) {
+        const matches = filter.value === 'all' || project.dataset.tech.split('|').includes(filter.value);
+        project.hidden = !matches;
+        visible += Number(matches);
+      }
+      count.textContent = visible === 1 ? '1 project' : `${visible} projects`;
+      empty.hidden = visible !== 0;
+    }
+
+    filter.addEventListener('change', updateProjects);
+    updateProjects();
+  </script>
+</body>
+</html>
